@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAIR BOSS 記帳系統</title>
+  <meta name="description" content="HAIR BOSS 髮型工作室｜全店營業額、設計師業績填報、BOSS 薪資與利潤管理系統" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HAIR BOSS 記帳系統" />
+  <meta property="og:description" content="HAIR BOSS 髮型工作室｜全店營業額、設計師業績填報與通訊錄" />
+  <meta property="og:image" content="./og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="apple-touch-icon" href="./app-icon.png" />
+  <style>
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      background: #111214; color: #f2f0eb;
+      font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .wrap { text-align: center; padding: 24px; }
+    .wrap img { width: 88px; height: 88px; border-radius: 10px; margin-bottom: 14px; }
+    .btn {
+      display: inline-block; margin-top: 16px; padding: 10px 22px;
+      background: #d49a4a; color: #111214; font-weight: 700;
+      text-decoration: none; border-radius: 4px;
+    }
+  </style>
+  <script>
+    // ★ 請將下方引號內的網址換成你的 Google Apps Script 部署網址 (/exec 結尾)
+    var GAS_URL = "https://script.google.com/macros/s/AKfycby-jC1CwGqK3NG1Ljg1882czA9Qqtx9ml-3ZOE_x41Bl30YBc2yP8D533aQKDsDBIfI/exec";
+    if (GAS_URL && GAS_URL.indexOf("https://script.google.com/") === 0) {
+      window.location.replace(GAS_URL);
+    }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <img src="./app-icon.png" alt="HAIR BOSS" />
+    <h2>HAIR BOSS 記帳系統</h2>
+    <p style="color:#9aa1ac;font-size:13px;">正在前往 HAIR BOSS 記帳系統...</p>
+    <a class="btn" id="go-btn" href="#">立即進入系統</a>
+  </div>
+  <script>
+    if (GAS_URL && GAS_URL.indexOf("https://script.google.com/") === 0) {
+      document.getElementById("go-btn").href = GAS_URL;
+    }
+  </script>
+</body>
+</html>
